@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm');globalThis.window=globalThis;globalThis.document={documentElement:{lang:'en'}};
+vm.runInThisContext(['engine.en','jordan.en','feed','live'].map(f=>fs.readFileSync('app/'+f+'.js','utf8').replace(/^if\(typeof module.*$/m,'')).join('\n')+';globalThis.X={mergeFeed,liveState,statNotes,feedStats}');
+const ev=(e,ty,de,team,p,a)=>({time:{elapsed:e},team:{id:team},player:{id:p,name:'N'+p},assist:{id:a||null,name:a?'N'+a:null},type:ty,detail:de});
+const fx=(st,el,h,a,events)=>({fixture:{id:1,status:{short:st,elapsed:el}},teams:{home:{id:7},away:{id:8}},goals:{home:h,away:a},events});
+let L={f0:'4-3-3',xi0:Object.fromEntries([...Array(11)].map((_,i)=>[i,'ap'+(i+1)])),per:1,base:0,run:null,ev:[],max:5};const A=(n,c)=>console.log(c?'ok ':'FAIL',n),S=l=>X.liveState(l);
+L.ev=[{k:'gf',m:12,p:'ap10'}];let f=fx('1H',14,1,0,[ev(11,'Goal','Normal Goal',7,10,9)]);L=X.mergeFeed(L,f,7);A('manual goal not doubled, assist added',S(L).gf==1&&L.ev[0].a=='ap9');A('clock follows feed',Math.floor(L.base)==14);
+L=X.mergeFeed(L,fx('1H',20,1,1,[f.events[0]]),7);A('score without details counts',S(L).ga==1);
+L=X.mergeFeed(L,fx('1H',21,1,1,[f.events[0],ev(20,'Goal','Normal Goal',8,55)]),7);A('details replace the placeholder',S(L).ga==1&&L.ev.filter(e=>e.k=='ga').length==1);
+L=X.mergeFeed(L,fx('1H',24,1,0,[f.events[0]]),7);A('cancelled goal removed',S(L).ga==0&&S(L).gf==1);
+const g=[f.events[0],ev(46,'subst','Substitution 1',7,6,15),ev(60,'Card','Yellow Card',7,4),ev(61,'Card','Red Card',8,56),ev(70,'subst','x',8,57,58)];
+L=X.mergeFeed(L,fx('2H',71,1,0,g),7);let s=S(L);A('sub either order',s.xi.includes('ap15')&&!s.xi.includes('ap6'));A('cards',s.yc.ap4==1&&s.orc==1);A('second half',L.per==2);
+L.ev.push({k:'sub',m:72,o:'ap9',i:'ap16',f:'4-3-3',xi:Object.fromEntries(s.xi.map((x,i)=>[i,x=='ap9'?'ap16':x]))});g.push(ev(73,'subst','x',7,9,16),ev(80,'Card','Red Card',7,4));L=X.mergeFeed(L,fx('2H',81,1,0,g),7);s=S(L);A('coach sub not doubled',s.subs==2&&L.ev.filter(e=>e.k=='sub').length==2);A('red -> 10',s.n==10);
+const n=JSON.stringify(L.ev);L=X.mergeFeed(L,fx('2H',82,1,0,g),7);A('stable on repeat',n==JSON.stringify(L.ev));
+L=X.mergeFeed(L,fx('2H',84,1,1,[...g,ev(83,'Goal','Own Goal',7,3)]),7);A('own goal by score',S(L).ga==1);
+const q=X.feedStats({statistics:[{team:{id:7},statistics:[{type:'Ball Possession',value:'31%'},{type:'Total Shots',value:2},{type:'Shots on Goal',value:0},{type:'Corner Kicks',value:null}]},{team:{id:8},statistics:[{type:'Ball Possession',value:'69%'},{type:'Total Shots',value:14},{type:'Shots on Goal',value:6},{type:'Corner Kicks',value:7}]}]},7);console.log(X.statNotes(q,50,{gf:0,ga:1}));
