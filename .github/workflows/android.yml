@@ -1,6 +1,6 @@
 name: Android app
 # Builds the Play Store bundle (unsigned) and a test app, and tries the test app on an emulator. No secrets here: the bundle is signed elsewhere.
-on: {workflow_dispatch: {}, push: {paths: ['android/**', '.github/workflows/android.yml']}}
+on: {workflow_dispatch: {}, push: {paths: ['android/**', index.html, privacy.html, '.github/workflows/android.yml']}}
 permissions: {contents: write}
 jobs:
   build:

@@ -1,8 +1,8 @@
 import json,os
 h=open('app/index.html').read()
-L="s.src=f+(l=='en'&&!/live|feed|free|bsd/.test(f)?'.en':'')+'.js';s.async=false;";assert L in h
-h=h.replace(L,"s.textContent=document.getElementById('src-'+f+(l=='en'&&!/live|feed|free|bsd/.test(f)?'.en':'')).textContent;")
-P=''.join(f'<script type="text/plain" id="src-{n}{x}">\n'+open(f'app/{n}{x}.js').read()+'\n</script>\n' for n,x in[(n,x) for x in['','.en'] for n in['engine','jordan','app']]+[('live',''),('feed',''),('free',''),('bsd','')])
+L="s.src=f+(l=='en'&&!/live|feed|free|bsd|crests/.test(f)?'.en':'')+'.js';s.async=false;";assert L in h
+h=h.replace(L,"s.textContent=document.getElementById('src-'+f+(l=='en'&&!/live|feed|free|bsd|crests/.test(f)?'.en':'')).textContent;")
+P=''.join(f'<script type="text/plain" id="src-{n}{x}">\n'+open(f'app/{n}{x}.js').read()+'\n</script>\n' for n,x in[(n,x) for x in['','.en'] for n in['engine','jordan','app']]+[('live',''),('feed',''),('free',''),('bsd',''),('crests','')])
 K=''.join(f'<script type="application/json" id="pack-{k}">'+open(f'app/packs/{k}.json').read().replace('<','\\u003c')+'</script>\n' for k in['wc','jo','sa','ua','qa','kw','en','es','it','de','l1','at','tr'])
 os.makedirs('out/free',exist_ok=True);open('out/free/index.html','w').write(h.replace("<script>{let l=null","<script>window.FREE=true</script>\n"+K+P+"<script>{let l=null"))
 h=h.replace("<script>{let l=null","<script>window.HOSTED=true</script>\n"+P+"<script>{let l=null");assert 'HOSTED=true' in h
