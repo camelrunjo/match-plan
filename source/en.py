@@ -462,6 +462,10 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 الدوري التركي=Turkish Süper Lig
 الدوري الأردني=Jordanian Pro League
 الدوري السعودي=Saudi Pro League
+الدوري الإماراتي=UAE Pro League
+الدوري القطري=Qatar Stars League
+الدوري الكويتي=Kuwaiti Premier League
+للدوري الإماراتي والقطري والكويتي قوائم هذا الموسم ونتائج الموسمين من ويكيبيديا، بلا تشكيلات. أيام المباريات السابقة غير معروفة، وترتيبها تقريبي. تظهر لك الأندية التي تأكدنا من حداثة قائمتها فقط، والبقية تختارها خصمًا. للدوري الكويتي 19 نتيجة فقط من هذا الموسم.=The UAE, Qatari and Kuwaiti leagues have this season's squads and two seasons of results from Wikipedia, without line-ups. The days of past matches are not known, and their order is approximate. Only clubs whose squad we could confirm as current are offered as your team; the others can be picked as opponents. The Kuwaiti league has only 19 results from this season.
 الدوريات العربية=Arab leagues
 أندية=clubs
 للدوري الأردني والسعودي قوائم هذا الموسم ونتائج الموسمين الماضي والحالي من ويكيبيديا=The Jordanian and Saudi leagues have this season's squads and the results of this season and last, from Wikipedia
