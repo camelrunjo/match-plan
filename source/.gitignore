@@ -1,5 +1,6 @@
 out/
 data/
+data
 __pycache__/
 # Arab league data comes from a paid results service and stays out of this public repository
 app/packs/f*.json

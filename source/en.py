@@ -459,6 +459,8 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 الدوري الإنجليزي=English Premier League
 الدوري الألماني=German Bundesliga
 الدوري النمساوي=Austrian Bundesliga
+الدوري التركي=Turkish Süper Lig
+للدوري التركي قوائم هذا الموسم ونتائجه حتى منتصفه (كل مبارياته حتى 20 كانون الأول 2026) من ويكيبيديا، بلا تشكيلات. مستوى لاعبيه مقدّر من عدد مبارياتهم وأهدافهم في الدوري.=The Turkish league has this season's squads and results up to the winter break (all matches to 20 December 2026), from Wikipedia, without line-ups. Its player levels are estimated from league appearances and goals.
 أندية جاهزة=Real teams
 افتح فريقًا حقيقيًا=Open a real team
 فرق حقيقية جاهزة=Real teams, ready to use
