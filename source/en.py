@@ -448,7 +448,7 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 شاهد مثالًا تجريبيًا=See a sample team
 نادٍ بأسماء وأرقام غير حقيقية=A club with made-up names and numbers
 عن البيانات=About the data
-بيانات الفرق الجاهزة مفتوحة وليست مباشرة: الأندية من موسم 2025/26، والمنتخبات من كأس العالم 2026.=The ready-made teams use open data, not live data: clubs from season 2025/26 and national teams from the 2026 World Cup.
+بيانات الفرق الجاهزة مفتوحة وليست مباشرة: قوائم الأندية لهذا الموسم، وتشكيلاتها من الموسم الماضي، والمنتخبات من كأس العالم 2026.=The ready-made teams use open data, not live data: this season’s club squads, last season’s club line-ups, and national teams from the 2026 World Cup.
 تفاصيل ومصادر البيانات=Data details and sources
 تجهيز الخطة=Preparing the plan
 الرئيسية=Home
@@ -469,8 +469,10 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 تأكيد وفتح الفريق=Confirm and open the team
 افتح الفريق=Open the team
 عن هذه البيانات=About this data
+قوائم لاعبي الأندية لهذا الموسم من ويكيبيديا=Club squads are this season’s, from Wikipedia
+، وأغلبها بعد إغلاق انتقالات الصيف. من ترك ناديه لا يظهر في تشكيلاته السابقة.=, most of them from just after the summer transfers. A player who left is not shown in his old club’s line-ups.
 التشكيلات والأهداف والتبديلات: الأندية من موسم 2025/26، والمنتخبات من كأس العالم 2026.=Line-ups, goals and substitutions: clubs from season 2025/26, national teams from the 2026 World Cup.
-للدوري الإنجليزي والألماني أيضًا جدول هذا الموسم، ونتائجه حتى 20 أيلول 2026. لا تشمل انتقالات اللاعبين الجديدة.=The English and German leagues also have this season's schedule, with results up to 20 September 2026. New transfers are not included.
+للدوري الإنجليزي والألماني أيضًا جدول هذا الموسم، ونتائجه حتى 20 أيلول 2026.=The English and German leagues also have this season's schedule, with results up to 20 September 2026.
 مستوى كل لاعب تقدير أولي من دقائق لعبه ونتيجة الفريق وهو في الملعب. وخطة كل مباراة مقدّرة من مراكز اللاعبين. عدّل ما تراه.=Each player level is a first estimate from his minutes and the score while he was on the pitch. Match formations are estimated from player positions. Change anything you disagree with.
 لا تتوفر تقييمات ولا تمريرات حاسمة ولا مصادر الأهداف، فحدد خطورة الخصم وضعفه بنفسك.=There are no ratings, assists or goal sources, so set the opponent's threats and weaknesses yourself.
 المصدر:=Source:
