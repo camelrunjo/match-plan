@@ -1,0 +1,53 @@
+--------- beginning of main
+01-01 13:46:17.953  1331  1888 W chromium: [0101/134617.953112:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:46:18.781  1864  1978 I chromium: [0101/134618.779897:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:46:18.783  1864  1978 I chromium: [0101/134618.783194:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:46:19.269  1206  2031 W chromium: [0101/134619.269310:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:46:19.578  1864  2043 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:46:20.098  2054  2069 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+01-01 13:46:20.098  2054  2069 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+01-01 13:46:20.847  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:20.848  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:20.882  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:21.042  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:21.089  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:33.031  1584  2869 W chromium: [0101/134633.027434:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+01-01 13:46:33.031  1584  2869 W chromium: 
+01-01 13:46:47.238  1584  3664 W chromium: [0101/134647.238738:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+01-01 13:46:47.238  1584  3664 W chromium: 
+01-01 13:46:47.381  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:46:47.407  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:14.078  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:14.125  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:57.644  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:57.644  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:57.644  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:57.663  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:47:57.666  2054  2069 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:05.937  4574  4602 E chromium: [0101/134805.935325:ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+01-01 13:48:05.938  4574  4602 I chromium: [0101/134805.938203:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:48:06.080  4574  4620 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:48:06.195  4605  4635 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+01-01 13:48:06.195  4605  4635 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+01-01 13:48:07.520  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:07.521  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:07.524  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:07.579  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:07.592  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:20.477  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:20.482  4605  4635 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:22.000  1584  2849 W chromium: [0101/134822.000017:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:48:23.187  4757  4791 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:48:23.187  4757  4791 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:48:23.200  1584  4796 I chromium: [0101/134823.200815:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:48:23.201  1584  4796 I chromium: [0101/134823.201150:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-01 13:48:23.248  4757  4801 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:48:23.301  1584  4826 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+01-01 13:48:23.513  4799  4856 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+01-01 13:48:23.513  4799  4856 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+01-01 13:48:24.149  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:24.156  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:36.975  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:36.978  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:58.226  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+01-01 13:48:58.248  4799  4856 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
