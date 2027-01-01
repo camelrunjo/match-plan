@@ -1,26 +1,27 @@
 # The Turkish league: app/packs/tr.json from public Wikipedia pages (CC BY-SA 4.0), read by fanpulse/tools/turkey.mjs in Saudi-N (branch plan-data).
 # Squads: each club's page. Results: the results table of the league page; dates: the clubs' own season pages, and for the rest the round, worked out from
 # the weekly win/draw/loss rows. Levels: a first estimate from league appearances (and goals) in each player's infobox. No line-ups: none are published there.
+# Clubs keep the numbers and names FanPulse365 uses for them (public/squads/euro.json), since its season data is stored under them.
 import json,re,sys,datetime,collections,hashlib
 D=json.load(open(sys.argv[1] if len(sys.argv)>1 else '../../data/tr/raw.json'))
-T=[x.split('|') for x in '''ALA|Alanyaspor|ألانيا سبور|Alanyaspor
-AME|Amedspor|آمد سبور|Amed S.F.K.
-BAŞ|İstanbul Başakşehir|باشاك شهير|İstanbul Başakşehir F.K.
-BEŞ|Beşiktaş|بشكتاش|Beşiktaş J.K.
-ÇOR|Çorum FK|تشوروم|Çorum F.K.
-ERZ|Erzurumspor|أرضروم سبور|Erzurumspor F.K.
-EYÜ|Eyüpspor|أيوب سبور|Eyüpspor
+T=[x.split('|') for x in '''GAL|Galatasaray|غلطة سراي|Galatasaray S.K. (football)
 FEN|Fenerbahçe|فنربخشة|Fenerbahçe S.K. (football)
-GAL|Galatasaray|غلطة سراي|Galatasaray S.K. (football)
-GAZ|Gaziantep FK|غازي عنتاب|Gaziantep F.K.
-GEN|Gençlerbirliği|غنتشلر بيرليغي|Gençlerbirliği S.K.
+BEŞ|Beşiktaş|بشكتاش|Beşiktaş J.K.
+TRA|Trabzonspor|طرابزون سبور|Trabzonspor
+BAŞ|Başakşehir|باشاك شهير|İstanbul Başakşehir F.K.
+SAM|Samsunspor|سامسون سبور|Samsunspor
 GÖZ|Göztepe|غوزتيبي|Göztepe S.K.
+KON|Konyaspor|قونيا سبور|Konyaspor
+RİZ|Rizespor|ريزا سبور|Çaykur Rizespor
+ALA|Alanyaspor|ألانيا سبور|Alanyaspor
+GAZ|Gaziantep|غازي عنتاب|Gaziantep F.K.
 KAS|Kasımpaşa|قاسم باشا|Kasımpaşa S.K.
 KOC|Kocaelispor|كوجالي سبور|Kocaelispor
-KON|Konyaspor|قونيا سبور|Konyaspor
-RİZ|Çaykur Rizespor|ريزا سبور|Çaykur Rizespor
-SAM|Samsunspor|سامسون سبور|Samsunspor
-TRA|Trabzonspor|طرابزون سبور|Trabzonspor'''.split('\n')]
+GEN|Gençlerbirliği|غنتشلر بيرليغي|Gençlerbirliği S.K.
+EYÜ|Eyüpspor|أيوب سبور|Eyüpspor
+ERZ|Erzurumspor|أرضروم سبور|Erzurumspor F.K.
+AME|Amed|آمد سبور|Amed S.F.K.
+ÇOR|Çorum|تشوروم|Çorum F.K.'''.split('\n')]
 ID={t[0]:i+1 for i,t in enumerate(T)};KEY={'alanya':'ALA','amed':'AME','akşehir':'BAŞ','beşiktaş':'BEŞ','çorum':'ÇOR','erzurum':'ERZ','eyüp':'EYÜ','fenerbahçe':'FEN','galatasaray':'GAL','gaziantep':'GAZ','gençlerbirliği':'GEN','göztepe':'GÖZ','kasımpaşa':'KAS','kocaeli':'KOC','konya':'KON','rize':'RİZ','samsun':'SAM','trabzon':'TRA'}
 def who(s):
     s=s.lower().replace('i̇','i');c={v for k,v in KEY.items() if k in s};return c.pop() if len(c)==1 else None

@@ -3,10 +3,11 @@
 import json,sys
 E=json.load(open(sys.argv[1] if len(sys.argv)>1 else '../../saudi-n/fanpulse/public/squads/euro.json'))
 for lg,L in E['t'].items():
+    if lg not in('en','de','at'):continue   # Turkey: turkey.py
     f=f'app/packs/{lg}.json';P=json.load(open(f));T={t['id']:t for t in P['teams']}
     for t in L:
         o=T.get(t['id'])
-        if o:assert o['en']==t['en'],(lg,o['en'],t['en']);o['p']=t['p'];o.pop('x',None)
+        if o:assert o['en']==t['en'],(lg,o['en'],t['en']);o['p']=t['p'];o.pop('x',None);t.get('off') and o.update(x=1)
         else:P['teams'].append(dict(id=t['id'],en=t['en'],ar=t['ar'],p=t['p']))
     has={t['id']:{p[0] for p in t['p']} for t in P['teams']};P['squads']=E['up']
     for m in P['m']:
