@@ -189,6 +189,7 @@ for c,en,ar,pg in T:
         q=next((z for z in('GK','DF','MF','FW') if z in q),'')
         if len(nm)<3 or not q:continue
         full=re.sub(r'\s*\(.*?\)','',lk);nm=full if full and len(nm.split())==1 and len(full.split())>1 and nm.split()[0] in full else nm
+        nm={'Yiğit Efe Demir': 'Yiğit Demir', 'Jayden Oosterwolde (*)': 'Jayden Oosterwolde', 'İrfan Can Kahveci': 'İrfan Kahveci', 'Amara Diouf (*)': 'Amara Diouf', 'Franculino Djú': 'Franculino'}.get(nm,nm)   # as FanPulse365 writes them
         b=next(tpl((D['players'].get(lk) or {}).get('x',''),r'infobox football biography[^|\n}]*'),None);I=fields(b) if b else {}
         bd=re.search(r'(\d{4})\|(\d+)\|(\d+)',I.get('birth_date') or I.get('birthdate') or f.get('age') or '');bd=f'{bd[1]}-{int(bd[2]):02}-{int(bd[3]):02}' if bd else None
         w=places(plain(I.get('position')),q) or places(intro((D['players'].get(lk) or {}).get('x','')),q)
