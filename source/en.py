@@ -460,6 +460,12 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 الدوري الألماني=German Bundesliga
 الدوري النمساوي=Austrian Bundesliga
 الدوري التركي=Turkish Süper Lig
+الدوري الأردني=Jordanian Pro League
+الدوري السعودي=Saudi Pro League
+الدوريات العربية=Arab leagues
+أندية=clubs
+للدوري الأردني والسعودي قوائم هذا الموسم ونتائج الموسمين الماضي والحالي من ويكيبيديا=The Jordanian and Saudi leagues have this season's squads and the results of this season and last, from Wikipedia
+، بلا تشكيلات. بعض تواريخ المباريات تقريبية بفارق أيام. مستوى اللاعب مقدّر من مبارياته وأهدافه، ومن لا بيانات عنه يأخذ مستوى متوسطًا.=, without line-ups. Some match dates are approximate, within days. Player levels are estimated from appearances and goals; a player with no data gets an average level.
 الدوري الإسباني=Spanish La Liga
 الدوري الإيطالي=Italian Serie A
 الدوري الفرنسي=French Ligue 1

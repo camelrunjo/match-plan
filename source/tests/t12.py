@@ -23,7 +23,7 @@ with P() as p:
         go('fksa','الهلال' if ar else 'Al-Hilal','');g.screenshot(path=f'/tmp/shots/f{L}1.png',full_page=True)
         g.click('.lk [data-act=pos]');g.wait_for_timeout(100);g.click('[data-act=ok]');g.wait_for_timeout(200);print('   note left',g.locator('.lk').count())
         g.click('nav [data-v=games]');g.screenshot(path=f'/tmp/shots/f{L}2.png');g.click('[data-act=hhome]')
-        for v,t,o in(('fjor','الوحدات','الفيصلي') if ar else('fjor','Wehdat','Faisaly')),(('fnat','السعودية','الكويت') if ar else('fnat','Saudi','Kuwait')),(('fegy','الزمالك','') if ar else('fegy','Zamalek','')),(('fqat','السد','') if ar else ('fqat','Sadd','')),(('ftun','الترجي','') if ar else ('ftun','Esp','')):go(v,t,o);g.click('[data-act=hhome]')
+        for v,t,o in(('jo','الوحدات','الفيصلي') if ar else('jo','Wehdat','Faisaly')),(('fnat','السعودية','الكويت') if ar else('fnat','Saudi','Kuwait')),(('fegy','الزمالك','') if ar else('fegy','Zamalek','')),(('fqat','السد','') if ar else ('fqat','Sadd','')),(('ftun','الترجي','') if ar else ('ftun','Esp','')):go(v,t,o);g.click('[data-act=hhome]')
         if not ar:print('arabic',re.findall('[\u0600-\u06ff]+',g.inner_text('body').replace('العربية',''))[:4])
         g.click('[data-v=wc]');g.wait_for_selector('.tg');print('wc ok')
     b.close()

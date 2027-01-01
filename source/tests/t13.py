@@ -19,5 +19,5 @@ with P() as p:
         g.click('[data-act=hhome]');pick('fksa',a,o);print(a,'v',o,bars(),'|',' / '.join(g.locator('h3:has-text("لماذا") + ul li').all_inner_texts())[:300],'|',g.inner_text('.stt').replace('\n',' '))
         print('   edge',[x.replace('\n',' ') for x in g.locator('.card:has(h2:text("أين نتفوق")) .du').all_inner_texts()],'hard',[x.replace('\n',' ') for x in g.locator('.card:has(h2:text("أخطر المواجهات")) .du').all_inner_texts()])
     g.screenshot(path='/tmp/shots/du.png',full_page=True)
-    g.click('[data-act=hhome]');pick('wc','الأردن','الجزائر');print('wc',bars(),g.locator('.pitch.sm .tk').count());g.click('[data-act=hhome]');pick('fjor','الوحدات','الفيصلي');print('jor',bars(),g.locator('.pitch.sm').count(),g.inner_text('.card:has(h2:text("خطة الخصم"))').replace('\n',' '))
+    g.click('[data-act=hhome]');pick('wc','الأردن','الجزائر');print('wc',bars(),g.locator('.pitch.sm .tk').count());g.click('[data-act=hhome]');pick('jo','الوحدات','الفيصلي');print('jor',bars(),g.locator('.pitch.sm').count(),g.inner_text('.card:has(h2:text("خطة الخصم"))').replace('\n',' '))
     print(g.evaluate('document.documentElement.scrollWidth'));b.close()
