@@ -1,7 +1,7 @@
 name: Android app
 # Builds the Play Store bundle (unsigned) and a test app, and tries the test app on an emulator. No secrets here: the bundle is signed elsewhere.
 on: {workflow_dispatch: {}, push: {paths: ['android/**', '.github/workflows/android.yml']}}
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,11 +18,10 @@ jobs:
       - run: sudo chmod 666 /dev/kvm
       - uses: reactivecircus/android-emulator-runner@v2
         with: {api-level: 35, target: google_apis, arch: x86_64, profile: pixel_6, disable-animations: true, working-directory: android, script: bash smoke.sh}
+      # The result is kept on the branch "android-build", one commit that each build replaces
       - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: match-plan-android
-          path: |
-            android/app/build/outputs/bundle/release/*.aab
-            android/app/build/outputs/apk/debug/*.apk
-            android/shots
+        run: |
+          mkdir -p /tmp/out && cp -r shots /tmp/out/ || true
+          cp app/build/outputs/bundle/release/*.aab app/build/outputs/apk/debug/*.apk /tmp/out/ || true
+          cd /tmp/out && git init -q -b android-build && git add -A && git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Android build of ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" android-build
