@@ -1,0 +1,28 @@
+name: Android app
+# Builds the Play Store bundle (unsigned) and a test app, and tries the test app on an emulator. No secrets here: the bundle is signed elsewhere.
+on: {workflow_dispatch: {}, push: {paths: ['android/**', '.github/workflows/android.yml']}}
+permissions: {contents: read}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults: {run: {working-directory: android}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - uses: gradle/actions/setup-gradle@v4
+        with: {gradle-version: '8.14.3'}
+      - run: python3 www.py
+      - run: gradle --no-daemon lintVitalRelease bundleRelease assembleDebug
+      - run: sudo chmod 666 /dev/kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with: {api-level: 35, target: google_apis, arch: x86_64, profile: pixel_6, disable-animations: true, working-directory: android, script: bash smoke.sh}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: match-plan-android
+          path: |
+            android/app/build/outputs/bundle/release/*.aab
+            android/app/build/outputs/apk/debug/*.apk
+            android/shots

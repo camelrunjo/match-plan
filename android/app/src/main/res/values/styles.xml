@@ -1,0 +1,1 @@
+<resources><color name="blue">#0B4A9E</color><color name="page">#E4F3FF</color><style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/page</item><item name="android:colorPrimary">@color/blue</item><item name="android:colorAccent">@color/blue</item></style></resources>

@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.khutta.matchplan'
+    compileSdk 36
+    defaultConfig { applicationId 'com.khutta.matchplan'; minSdk 26; targetSdk 36; versionCode 1; versionName '1.0' }
+    buildTypes { release { minifyEnabled false } }   // the bundle is signed afterwards, with the upload key, which is not kept here
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources { localeFilters += ['ar', 'en'] }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.14.0'; implementation 'androidx.activity:activity:1.10.1' }

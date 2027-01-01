@@ -449,6 +449,7 @@ TX=dict(l.split('=',1) for l in '''مدافع حر خلف مهاجميهم=A spa
 نادٍ بأسماء وأرقام غير حقيقية=A club with made-up names and numbers
 عن البيانات=About the data
 بيانات الفرق الجاهزة مفتوحة وليست مباشرة: قوائم الأندية لهذا الموسم، وتشكيلاتها من الموسم الماضي، والمنتخبات من كأس العالم 2026.=The ready-made teams use open data, not live data: this season’s club squads, last season’s club line-ups, and national teams from the 2026 World Cup.
+سياسة الخصوصية=Privacy policy
 تفاصيل ومصادر البيانات=Data details and sources
 تجهيز الخطة=Preparing the plan
 الرئيسية=Home

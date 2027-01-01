@@ -1,0 +1,7 @@
+android/.gradle
+android/build
+android/app/build
+android/app/src/main/assets/www/index.html
+android/app/src/main/assets/www/privacy.html
+*.jks
+*.keystore
