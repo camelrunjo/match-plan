@@ -13,6 +13,10 @@ def tap(t,tries=6):
             if t in s and b[3]>b[1] and 150<(b[1]+b[3])//2<2200:sh('shell','input','tap',str((b[0]+b[2])//2),str((b[1]+b[3])//2));print('tapped',t,b,flush=True);time.sleep(4);return True
         sh('shell','input','swipe','500','1500','500','800','400');time.sleep(2)
     print('NOT FOUND',t,[s for s,_ in nodes() if s][:40],flush=True);return False
+import sys
+if 'ar' in sys.argv:
+    shot('9-ar-home');tap('الدوري الأردني');tap('الرمثا');tap('الوحدات');time.sleep(3);shot('a-ar-plan');tap('نسخ لواتساب',10);shot('b-share');sh('shell','input','keyevent','4');time.sleep(2)
+    print('launcher name',[s for s,_ in nodes() if s][:6]);sys.exit()
 tap('Jordanian Pro League');shot('2-teams');tap('Al-Ramtha');shot('3-opponent');tap('Al-Wehdat');time.sleep(3);shot('4-plan')
 sh('shell','input','keyevent','4');time.sleep(3);shot('5-back');print('after back',[s for s,_ in nodes() if s][:12])
 tap('Privacy policy',12);shot('6-privacy');sh('shell','input','keyevent','4');time.sleep(5);shot('7-back-home');print('after privacy back',[s for s,_ in nodes() if s][:12])
